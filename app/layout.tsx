@@ -67,10 +67,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f1ea" },
-    { media: "(prefers-color-scheme: dark)", color: "#12100d" },
-  ],
+  themeColor: "#12100d",
 }
 
 export default function RootLayout({
@@ -85,7 +82,7 @@ export default function RootLayout({
       className={`${archivo.variable} ${plexMono.variable} bg-background`}
     >
       <body className="overflow-x-hidden bg-background font-sans text-foreground antialiased">
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false} disableTransitionOnChange>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
           {children}
           <Analytics />
         </ThemeProvider>
