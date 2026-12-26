@@ -138,11 +138,6 @@ export function Hero() {
                   <span className="text-accent-strong">B.E. Robotics &amp; AI</span>
                 </figcaption>
               </div>
-
-              <div className="absolute -left-4 bottom-14 hidden rounded-md border border-foreground/15 bg-background px-4 py-3 shadow-[0_14px_34px_rgb(var(--foreground)/0.1)] sm:block lg:-left-8">
-                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-accent-strong">Now</p>
-                <p className="mt-1 text-sm font-semibold leading-tight">Student Intern — KodNest</p>
-              </div>
             </figure>
           </motion.div>
         </div>
