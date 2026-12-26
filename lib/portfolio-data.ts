@@ -61,7 +61,7 @@ export const experiences: Experience[] = [
   {
     title: "Student Intern",
     company: "KodNest",
-    duration: "Feb 2026 – Present",
+    duration: "Feb 2026 – Jun 2026",
     location: "Bangalore",
     description: [
       "Engaged in a 4-month Full Stack Development Internship with industry-aligned curriculum covering Frontend (React), Backend (Java/Python), and Database Management.",
@@ -73,7 +73,7 @@ export const experiences: Experience[] = [
   {
     title: "Intern",
     company: "Learners Byte",
-    duration: "Jan 2026 – Present",
+    duration: "Jan 2026 – Jun 2026",
     location: "Hyderabad, Telangana",
     description: [
       "Participating in a 4-Month Virtual National AI Internship certified under NEAT 6.0, covering 15+ programming languages and Generative AI development.",
